@@ -12,6 +12,7 @@ The sources are Apple's tarballs, unchanged: from each project's tag in [apple-o
 
 - [roots-9L30](https://github.com/nyg/PowerDarwin-roots/releases/tag/roots-9L30): 524 Roots, 1.04 GB. Each is named after its build and its file: `9L30_xnu.root.tar.gz` is `src.macosforge.org/Roots/9L30/xnu.root.tar.gz`.
 - [sources-9L30](https://github.com/nyg/PowerDarwin-roots/releases/tag/sources-9L30): 364 source tarballs, 1.00 GB: the source of each Root, at the version that Root was built from, and SQLite 46.1, which PowerDarwin builds.
+- [sources-openfwwf-5.2](https://github.com/nyg/PowerDarwin-roots/releases/tag/sources-openfwwf-5.2): the sources of OpenFWWF 5.2, the open firmware that PowerDarwin assembles for the iMac G5's Wi-Fi chip, and of b43-tools at commit `36284a5`, whose assembler builds it. They are not Apple's. Both are unchanged and hold their licences: the GPL version 2 for OpenFWWF and the assembler, and those in their folders for b43-tools' other tools. The release's own `sources.sha256` checks them.
 
 [roots.tsv](roots.tsv) lists each Root with its original address, size, SHA-256, project, version, source tarball and licence, and [sources.tsv](sources.tsv) each source tarball with its size, SHA-256, address and licence. [roots.sha256](roots.sha256) and [sources.sha256](sources.sha256) check a download: `shasum -a 256 -c roots.sha256` in the folder that holds the downloaded Roots.
 
